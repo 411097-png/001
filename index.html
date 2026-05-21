@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>翻頁背單字</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <div>
+        <h1>翻頁背單字</h1>
+        <p>正面顯示英文單字，背面顯示翻譯、詞性、例句與字根分析。</p>
+      </div>
+      <div class="hero-actions">
+        <button id="prevBtn">上一個</button>
+        <button id="flipBtn">翻面</button>
+        <button id="nextBtn">下一個</button>
+      </div>
+    </section>
+
+    <section class="card-area">
+      <article class="word-card" id="wordCard">
+        <div class="card-face card-front" id="cardFront"></div>
+        <div class="card-face card-back" id="cardBack"></div>
+      </article>
+    </section>
+
+    <section class="search-panel">
+      <div class="section-title">
+        <h2>罐裡單字搜尋</h2>
+        <p>輸入單字，自動查詢線上 API 字典結果。</p>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="輸入英文單字..." autocomplete="off" />
+        <button id="searchBtn">搜尋</button>
+      </div>
+      <div class="search-result" id="searchResult">
+        <p class="hint">請輸入英文單字並按搜尋。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
